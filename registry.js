@@ -12,6 +12,7 @@
 import { META_SERVICE, META_APP } from '@opentiny/tiny-engine-meta-register'
 import engineConfig from './engine.config'
 import { HttpService } from './src/composable'
+import CustomGenCode from './src/plugins/custom-gen-code'
 
 export default {
   [META_SERVICE.Http]: HttpService,
@@ -40,8 +41,13 @@ export default {
         // 支持切换组
         [META_APP.Lang]: {
           insertAfter: META_APP.ViewSetting
+        },
+        [CustomGenCode.id]: {
+          insertBefore: META_APP.ThemeSwitch
+          // insertAfter: META_APP.GenerateCode
         }
       }
     }
-  }
+  },
+  [CustomGenCode.id]: CustomGenCode
 }
