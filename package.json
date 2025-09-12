@@ -8,7 +8,8 @@
     "build:alpha": "cross-env NODE_OPTIONS=--max-old-space-size=10240 vite build --mode alpha",
     "build": "cross-env NODE_OPTIONS=--max-old-space-size=10240 vite build",
     "serve:frontend": "cross-env vite",
-    "serve:mock": "node node_modules/@opentiny/tiny-engine-mock/dist/app.js"
+    "serve:mock": "node node_modules/@opentiny/tiny-engine-mock/dist/app.js",
+    "serve:slides": "npx --yes http-server -c-1 -p 8081 . -o /slide.html"
   },
   "dependencies": {
     "@opentiny/tiny-engine": "^2.8.0",

@@ -1,4 +1,3 @@
-// TODO: 支持4种 import 的形式
 export function generateImportStatement(config) {
   const { moduleName, exportName, alias, destructuring } = config
 
